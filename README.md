@@ -43,3 +43,7 @@ Run its tests with `node --test`.
 Read a skill before installing it, including these. An agent follows a skill's instructions, and some skills run scripts.
 
 Product details were checked against the official documentation on 2026-12-25. They change often, so check the linked pages.
+
+## License
+
+[MIT](LICENSE)
