@@ -1,0 +1,7 @@
+{
+  "bannedPhrases": ["it is important to note", "in this section", "as we will see", "as noted above", "moving on"],
+  "flagWords": ["very", "really", "extremely", "leverage", "optimize", "unlock"],
+  "sentenceAverage": [15, 25],
+  "longSentenceWords": 45,
+  "longParagraphWords": 200
+}
